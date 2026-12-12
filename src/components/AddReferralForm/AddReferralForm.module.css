@@ -16,7 +16,6 @@ form input, button, select, option{
     border-radius: 10px;
     padding: 15px;
     width: 100%;
-    /* margin: 0 30px; */
     font-size: 16px;
     font-weight: 500;
     display: block;          /* ← это главное исправление */
@@ -25,7 +24,6 @@ form input, button, select, option{
 button{
     color: black;
     background-color: #D5D5D5;
-    /* background-color: #f1f1f1; */
 }
 
 form div{
@@ -48,14 +46,11 @@ form div button:nth-child(2){
     flex-direction: row;
 }
 .dates input:nth-child(1){
-    /* background-color: #2E1B1B; */
     border: solid 1px #2E1B1B;
 }
 .dates input:nth-child(2){
-    /* background-color: #2E281B; */
     border: solid 1px #2E281B;
 }
 .dates input:nth-child(3){
-    /* background-color: #242E1B; */
     border: solid 1px #242E1B;
 }

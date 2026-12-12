@@ -86,14 +86,8 @@ const handleCopyId = async (id) => {
               onClick={() => handleCopyId(data.user.trim().split(/\s+/)[0])}
               title="Нажмите, чтобы скопировать ID"
               >
-
-              {/* {data.user.split(' ')[0]} */}
               
               {copiedId === data.user.trim().split(/\s+/)[0] ? <span className={Styles.copyTooltip}>Скопировано</span> : data.user.split(' ')[0]}
-
-              {/* {copiedId === data.user.trim().split(/\s+/)[0] && (
-                <span className={Styles.copyTooltip}>✔︎</span>
-              )} */}
               </span>
               
               </p>
