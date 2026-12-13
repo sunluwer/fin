@@ -193,7 +193,6 @@ if (selectedPeriod !== 'all') {
 
 
 
-
   // Расчёты
   const countRegister = periodReferrals.filter(r => r.status === 'Оформлен').length;
   const sumRegister = periodReferrals
